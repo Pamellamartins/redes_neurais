@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 mnist_data/
 daily-min-temperatures.csv
+aclImdb/
+aclImdb_v1.tar.gz
